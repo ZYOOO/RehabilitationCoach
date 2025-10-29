@@ -1,0 +1,24 @@
+# Python 3.10 项目依赖
+# 使用方法：pip install -r requirements.txt
+
+# 核心后端框架
+fastapi==0.103.2
+uvicorn==0.22.0
+pydantic==1.10.13
+
+# 视频处理和AI识别
+opencv-python==4.8.1.78
+mediapipe==0.10.9
+numpy==1.24.3
+
+# WebSocket支持
+websockets==11.0.3
+
+# 环境变量管理
+python-dotenv==0.19.2
+
+# 串口通信
+pyserial==3.5
+
+# 其他工具
+python-multipart==0.0.6
